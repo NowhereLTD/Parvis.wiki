@@ -80,3 +80,62 @@ element {
 </article>
 ```
 </p></details>
+
+
+<details><summary>Dialog</summary><p>
+```html
+<!-- A Dialog Element -->
+<article class="dialog">
+  <input type="checkbox" id="check1"></input>
+  <label for="check1">Dialog</label>
+  <section class="dialog--content">
+    <h1>Hello World</h1>
+  </section>
+</article>
+```
+</p></details>
+
+
+
+<h1>Flex</h1>
+
+<details><summary>Flex</summary><p>
+```css
+/*
+  Default Flex Box
+  f--s-[number] : Flex start (number: 0-12)
+  f--e-[number] : Flex end (number: 0-12)
+*/
+```
+```html
+<main class="f--s-1 f--e-9"></main>
+```
+</p></details>
+
+
+<details><summary>Flex Display</summary><p>
+```css
+/*
+  Screen Size Flex Box
+  fd--[size]s-[number] : Flex start (size: l [large], m [middle], s [short], number: 0-12)
+  fd--[size]e-[number] : Flex end (size: l [large], m [middle], s [short], number: 0-12)
+*/
+```
+```html
+<main class="fd--ls-1 fd--le-9 fd--ss-0 fd--se-12"></main>
+```
+</p></details>
+
+
+<details><summary>Flex Dynamic (experimental)</summary><p>
+```css
+/*
+  Dynamic Flex Box
+  f--s : Flex start
+  f--e : Flex end
+*/
+```
+```html
+<main class="f--s f--e" fs=1 fe=9></main>
+```
+</p></details>
