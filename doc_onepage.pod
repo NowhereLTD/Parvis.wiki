@@ -1,0 +1,82 @@
+<h1>Base</h1>
+<details><summary>Bars</summary><p>
+```html
+<nav class="bar--top">
+  <h1 style="padding-left: 1em;">My Application</h1>
+</nav>
+```
+</p></details>  
+
+
+<details><summary>Colors</summary><p>
+```css
+element {
+  color: var(--color-dark-1-greyblue);
+}
+```
+</p></details>  
+
+
+<details><summary>Core</summary><p>
+```html
+<!-- Make text selectable -->
+<section class="selectable">
+  Text to Copy.
+</section>
+
+<!-- Reset Element to base-->
+<button class="initial"></button>
+```
+</p></details>  
+
+
+
+<h1>Elements</h1>
+
+<details><summary>Buttons</summary><p>
+```html
+<!-- A default Button -->
+<button>Click me</section>
+
+<!-- A round Button -->
+<button class="btn--round">&#43;</button>
+
+<!-- A flat Button -->
+<button class="btn--flat">Click me</button>
+```
+</p></details>
+
+
+
+<details><summary>Cards</summary><p>
+```html
+<!-- A default Card -->
+<article class="card">
+ <h1>Card Header</h1>
+</article>
+
+<!-- A material Card -->
+<article class="card--elevated">
+ <h1>Card Header</h1>
+</article>
+
+<!-- A Card with border -->
+<article class="card--outlined">
+ <h1>Card Header</h1>
+</article>
+```
+</p></details>
+
+
+<details><summary>Collapsible</summary><p>
+```html
+<!-- A Collapsible Element -->
+<article class="collapsibles">
+  <input type="checkbox" id="collapsible_check1"></input>
+  <label for="collapsible_check1">Collapsible</label>
+  <section class="collapsible--content">
+    <h1>Hello World</h1>
+  </section>
+</article>
+```
+</p></details>
