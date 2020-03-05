@@ -36,7 +36,7 @@ element {
 <details><summary>Buttons</summary><p>
 ```html
 <!-- A default Button -->
-<button>Click me</section>
+<button>Click me</button>
 
 <!-- A round Button -->
 <button class="btn--round">&#43;</button>
