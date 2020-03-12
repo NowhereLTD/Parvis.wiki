@@ -19,7 +19,7 @@ Parvis is a minimal only CSS library to create websites with material design.
 ### Elements
 |     Name    | Status |
 |:-----------:|:------:|
-|    alert    |    ↺   |
+|    alert    |    ✔   |
 |    button   |    ✔   |
 |    cards    |    ✔   |
 | collapsible |    ✔   |
@@ -28,6 +28,11 @@ Parvis is a minimal only CSS library to create websites with material design.
 |  headlines  |    ✔   |
 |    media    |    ✔   |
 |    tables   |    ↺   |
+
+#### Extensions
+|     Name   | Status |
+|:----------:|:------:|
+| betterform |    ↺   |
 
 
 ### Flex
